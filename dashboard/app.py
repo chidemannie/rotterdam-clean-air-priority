@@ -32,7 +32,7 @@ required = ("Rotterdam_priority_area_results.csv", "Rotterdam_priority_compariso
             "Rotterdam_Corridor_Empirical_Check.csv", "Rotterdam_residential_grid.csv")
 source = generated if all((generated / name).is_file() for name in required) else ROOT / "expected"
 st.caption("Source: freshly generated results" if source == generated else
-           "Source: repository reference tables. Run bash run.sh to view your own results and residential map.")
+           "Source: repository reference tables. Run bash run.sh to view your own results.")
 
 area_table = read_table(required[0])
 comparison = read_table(required[1]).set_index("specification")
@@ -79,8 +79,9 @@ with map_panel:
     st.subheader("Residential grid")
     focus = st.selectbox("Highlight an area", [""] + sorted(names.index, key=lambda code: names[code]),
                          format_func=lambda code: names[code] if code else "No highlight")
-    if source == generated:
-        grid = read_table("Rotterdam_residential_grid.csv")
+    if source == generated or (source / "Rotterdam_residential_map_grid.csv").is_file():
+        grid_file = required[-1] if source == generated else "Rotterdam_residential_map_grid.csv"
+        grid = read_table(grid_file)
         codes = grid.wijk if scenario.startswith("district") else grid.buurt
         styles = codes.map(areas.set_index("area_code").status).fillna("missing_SES")
         if scenario == "area_split":
