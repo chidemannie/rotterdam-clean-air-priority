@@ -1,0 +1,8 @@
+name: rotterdam-gis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - gdal=3.10
+  - numpy=2.2
+  - matplotlib=3.10

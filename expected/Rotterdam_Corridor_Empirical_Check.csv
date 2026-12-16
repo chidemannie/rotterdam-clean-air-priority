@@ -1,0 +1,7 @@
+corridor,nwb_link_ids,buffer_m,mean_modelled_no2_ug_m3,no2_valid_pixels,no2_total_pixels,mean_canopy_pct,canopy_valid_pixels,canopy_total_pixels,published_residents_in_rotterdam_grid_cells_within_buffer,populated_grid_cells
+Martinus Steijnstraat,188269016,50,19.015,23,23,0.338,151,151,45,1
+Martinus Steijnstraat,188269016,100,19.032,72,72,2.09,457,457,485,5
+Martinus Steijnstraat,188269016,300,19.65,514,514,1.269,3255,3255,3810,26
+Kievitslaan approach,601248282|601248283,50,23.059,21,21,19.752,129,129,105,1
+Kievitslaan approach,601248282|601248283,100,22.751,66,66,28.778,415,415,105,1
+Kievitslaan approach,601248282|601248283,300,22.241,498,498,25.627,3125,3125,255,7
