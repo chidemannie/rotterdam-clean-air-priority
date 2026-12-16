@@ -2,6 +2,14 @@
 
 A Planetary Health Design Lab project developed by Emmanuel Ifechukwude Benyeogor.
 
+## Interactive dashboard
+
+[Open the Rotterdam Clean Air Priority dashboard](https://rotterdam-clean-air-priority.streamlit.app/)
+
+Compare screening scenarios, search neighbourhoods by name or CBS code, and see which areas and how many residents are flagged. The dashboard also shows how the shortlist changes across the 5–100% tail cutoffs, how it changes when historical park proximity replaces tree canopy, and the modelled NO₂, canopy and resident counts around the candidate corridors. You can download filtered area results as a CSV.
+
+The hosted dashboard uses the reference tables in this repository. The residential-grid map is available when running the dashboard locally with the generated grid. If Streamlit prompts you to sign in, use an account that has been granted access.
+
 This workflow answers a descriptive question. Which Rotterdam neighbourhoods are jointly flagged by high modelled residential NO₂, low nearby tree canopy and low socioeconomic status, and how does that shortlist change when the inputs or decision rule change? A separate corridor screen examines whether the candidate streets provide contrasting settings for future intervention modelling.
 
 ## 1. Install and run
